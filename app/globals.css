@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b1220;
+  --card: #0f172a;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(180deg, var(--bg), #0a0f1c);
+  color: var(--text);
+}
+
+.container-responsive {
+  @apply max-w-5xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.card {
+  @apply bg-[color:var(--card)] rounded-xl border border-white/10 shadow-lg;
+}
+
+/* Chord-word stack */
+.chord-stack {
+  @apply inline-flex flex-col items-center align-top leading-tight text-center select-text;
+}
+.chord {
+  @apply text-brand text-xs sm:text-sm font-semibold -mb-1;
+}
+.word {
+  @apply text-base sm:text-lg;
+}
